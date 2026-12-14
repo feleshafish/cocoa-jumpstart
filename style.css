@@ -1,7 +1,10 @@
 img {
     width: 200px;
+    align-self: center;
 }
 
 body {
     text-align: center;
+    background: rgb(204, 238, 249);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
